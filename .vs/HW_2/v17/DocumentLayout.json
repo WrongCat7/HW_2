@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Monster.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Monster.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Archer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Archer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Warrior.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Warrior.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Thief.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Thief.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Magician.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Magician.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Monster.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Monster.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Magician.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Magician.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Warrior.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Warrior.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Archer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Archer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Thief.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A586D81-6769-4E53-A93A-61F1B7D8034C}|HW_2\\HW_2.vcxproj|solutionrelative:HW_2\\Thief.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Monster.cpp",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Monster.cpp",
+              "RelativeDocumentMoniker": "HW_2\\Monster.cpp",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Monster.cpp",
+              "RelativeToolTip": "HW_2\\Monster.cpp",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwEcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-21T02:58:14.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Archer.cpp",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Archer.cpp",
+              "RelativeDocumentMoniker": "HW_2\\Archer.cpp",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Archer.cpp",
+              "RelativeToolTip": "HW_2\\Archer.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-19T05:55:44.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Warrior.cpp",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Warrior.cpp",
+              "RelativeDocumentMoniker": "HW_2\\Warrior.cpp",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Warrior.cpp",
+              "RelativeToolTip": "HW_2\\Warrior.cpp",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwCMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-19T05:52:15.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Magician.cpp",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Magician.cpp",
+              "RelativeDocumentMoniker": "HW_2\\Magician.cpp",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Magician.cpp",
+              "RelativeToolTip": "HW_2\\Magician.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-19T05:51:46.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Thief.cpp",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Thief.cpp",
+              "RelativeDocumentMoniker": "HW_2\\Thief.cpp",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Thief.cpp",
+              "RelativeToolTip": "HW_2\\Thief.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-19T05:52:04.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Player.cpp",
+              "RelativeDocumentMoniker": "HW_2\\Player.cpp",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Player.cpp",
+              "RelativeToolTip": "HW_2\\Player.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-18T06:23:52.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\main.cpp",
+              "RelativeDocumentMoniker": "HW_2\\main.cpp",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\main.cpp",
+              "RelativeToolTip": "HW_2\\main.cpp",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-18T06:23:44.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Archer.h",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Archer.h",
+              "RelativeDocumentMoniker": "HW_2\\Archer.h",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Archer.h",
+              "RelativeToolTip": "HW_2\\Archer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-19T06:11:04.058Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Warrior.h",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Warrior.h",
+              "RelativeDocumentMoniker": "HW_2\\Warrior.h",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Warrior.h",
+              "RelativeToolTip": "HW_2\\Warrior.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-19T08:01:23.197Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Player.h",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Player.h",
+              "RelativeDocumentMoniker": "HW_2\\Player.h",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Player.h",
+              "RelativeToolTip": "HW_2\\Player.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-18T06:27:53.892Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Thief.h",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Thief.h",
+              "RelativeDocumentMoniker": "HW_2\\Thief.h",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Thief.h",
+              "RelativeToolTip": "HW_2\\Thief.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-19T07:59:56.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Magician.h",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Magician.h",
+              "RelativeDocumentMoniker": "HW_2\\Magician.h",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Magician.h",
+              "RelativeToolTip": "HW_2\\Magician.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-18T06:27:47.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Monster.h",
+              "DocumentMoniker": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Monster.h",
+              "RelativeDocumentMoniker": "HW_2\\Monster.h",
+              "ToolTip": "E:\\SparutaCoding\\Unreal\\Homework\\HW_2\\HW_2\\Monster.h",
+              "RelativeToolTip": "HW_2\\Monster.h",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-21T02:58:25.863Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
